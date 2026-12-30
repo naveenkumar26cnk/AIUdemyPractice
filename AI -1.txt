@@ -14,4 +14,4 @@ video -32 firewall blocking settings to run the code in cloud vs code
 Note: Agent instructions and agent skill are very important in cloud building project.
 
 video-33 without doing pullrequest from cloud this video demonstrate
-vide0-35 mcp server to connect to db
+vide0-35 mcp server to connect to db 
